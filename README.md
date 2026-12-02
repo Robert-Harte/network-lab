@@ -155,14 +155,19 @@ These are deliberately simple and exist only inside the simulator. Never reuse t
 
 ## Progress
 
-- [ ] Part 0: ISP and public web server
-- [ ] Part 1: Initial setup
-- [ ] Part 2: VLANs, EtherChannel and trunking
-- [ ] Part 3: IP addressing, Layer-3 EtherChannel, router-on-a-stick, HSRP
-- [ ] Part 4: Rapid Spanning Tree Protocol
-- [ ] Part 5: Static and dynamic routing
-- [ ] Part 6: Network services (DHCP, DNS, NTP, SNMP, Syslog, FTP, SSH, NAT)
-- [ ] Part 7: Security (ACLs and Layer-2 features)
-- [ ] Part 8: IPv6
+- [x] Part 0: ISP and public web server
+- [x] Part 1: Initial setup
+- [x] Part 2: VLANs, EtherChannel and trunking
+- [x] Part 3: IP addressing, Layer-3 EtherChannel, router-on-a-stick, HSRP
+- [x] Part 4: Rapid Spanning Tree Protocol
+- [x] Part 5: Static and dynamic routing
+- [x] Part 6: Network services (DHCP, DNS, NTP, SNMP, Syslog, FTP, SSH, NAT)
+- [x] Part 7: Security (ACLs and Layer-2 features)
+- [x] Part 8: IPv6
 - [ ] Part 9: Wireless
 - [ ] Part 10: Testing and verification
+
+## Notes
+
+- On the initial setup stage, I have only added passwords and accounts to the two routers: R1 and R2. The switches will have them added at the end to save time!
+
